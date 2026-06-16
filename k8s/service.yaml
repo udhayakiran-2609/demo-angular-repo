@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: demo-angularrepo
+  labels:
+    backstage.io/kubernetes-id: demo-angularrepo
+spec:
+  selector:
+    app: demo-angularrepo
+
+  ports:
+  - port: 80
+    targetPort: 80
+
+  type: ClusterIP

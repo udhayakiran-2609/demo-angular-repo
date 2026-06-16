@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: demo-angularrepo
+  description: Sample Application
+spec:
+  type: team
+  profile:
+    displayName: 
+  children: []
